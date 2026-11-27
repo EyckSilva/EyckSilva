@@ -30,4 +30,3 @@ Explore meus projetos, experiências e tecnologias em meu portfólio pessoal.
 
 - **LinkedIn:** [linkedin.com/in/eyck-silva](https://linkedin.com/in/eycksilva)
 - **E-mail:** [eycksilva1@gmail.com](mailto:eycksilva1@gmail.com)
-- **Portfólio:** [portfolio-eyck.vercel.app](https://portfolio-eyck.vercel.app)
