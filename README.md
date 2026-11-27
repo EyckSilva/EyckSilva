@@ -7,7 +7,7 @@ Sou desenvolvedor e estudante de Sistemas de Informação na Universidade Tirade
 
 Desenvolvo aplicações web e soluções digitais, trabalhando com interfaces responsivas, APIs, autenticação e bancos de dados.
 
-## 🚀 Tecnologias
+##  Tecnologias
 
 **Front-end:** React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS.
 
@@ -26,7 +26,7 @@ Explore meus projetos, experiências e tecnologias em meu portfólio pessoal.
 ### [ Acessar meu portfólio](https://portfolio-eyck.vercel.app)
 
 
-## 📫 Contato
+##  Contato
 
 - **LinkedIn:** [linkedin.com/in/eyck-silva](https://linkedin.com/in/eycksilva)
 - **E-mail:** [eycksilva1@gmail.com](mailto:eycksilva1@gmail.com)
